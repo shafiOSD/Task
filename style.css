@@ -1,0 +1,113 @@
+body {
+    background-color:#3498DB;
+    font-family:Arial;
+    margin:0;
+}
+
+h1 {
+    background-color:#FF4D4D;
+    color: #FFC300;
+    padding: 20px;
+    margin: 0;
+}
+
+header h1 {
+    text-transform: uppercase;
+    letter-spacing: 3px;
+}
+
+h2 {
+    text-align: center;
+}
+
+table {
+    border-collapse: collapse;
+    width: 400px;
+    margin: 20px auto;
+    background-color: white;
+}
+
+th, td {
+    border: px solid black;
+    padding: 10px;
+    text-align: center;
+}
+
+th {
+    background-color:#DA70D6;
+    color: white;
+}
+
+form {
+    max-width: 560px;
+    margin: 25px auto;
+    padding: 20px;
+    background-color: white;
+    border: 1px solid gray;
+    border-radius: 10px;
+    box-shadow: 0 0 10px gray;
+}
+
+input[type="text"],
+input[type="number"],
+input[type="password"],
+input[type="date"],
+select {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid gray;
+}
+
+input:focus, select:focus {
+    border-color: blue;
+    outline: none;
+}
+
+.radio label {
+    display: inline-block;
+    margin-right: 10px;
+}
+
+.trainer {
+    display: flex;
+    gap: 15px;
+}
+
+.trainer div {
+    width: 50%;
+}
+
+.error {
+    color: red;
+    font-size: 12px;
+    margin: 3px 0 10px;
+}
+
+button {
+    background-color: #3498db;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #21618c;
+}
+
+button:disabled {
+    background-color: gray;
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+#finalMessage {
+    display: none;
+    color: green;
+    border: 1px solid green;
+    padding: 10px;
+}
